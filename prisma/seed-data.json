@@ -1,0 +1,968 @@
+[
+  {
+    "id": 1001,
+    "departureDate": "2026-01-02",
+    "returnDate": null,
+    "package": "PRIVATE TRIP",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 28,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 28,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 1002,
+    "departureDate": "2026-01-06",
+    "returnDate": null,
+    "package": "PREMIUM 9D",
+    "sector": "JEDDAH",
+    "flight": "MAS",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 10,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 20,
+    "achievementPercent": 33
+  },
+  {
+    "id": 1003,
+    "departureDate": "2026-01-15",
+    "returnDate": null,
+    "package": "PREMIUM",
+    "sector": "JEDDAH",
+    "flight": "MAS",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 25,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 5,
+    "achievementPercent": 83
+  },
+  {
+    "id": 1004,
+    "departureDate": "2026-02-02",
+    "returnDate": null,
+    "package": "PREMIUM",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 4,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 22,
+      "B": 4,
+      "FIT": 0
+    },
+    "balance": 8,
+    "achievementPercent": 76
+  },
+  {
+    "id": 1005,
+    "departureDate": "2026-02-09",
+    "returnDate": null,
+    "package": "PREMIUM 9D",
+    "sector": "JEDDAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 20,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 10,
+    "achievementPercent": 67
+  },
+  {
+    "id": 1006,
+    "departureDate": "2026-02-16",
+    "returnDate": null,
+    "package": "PRIVATE TRIP",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 0,
+      "B": 7,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 7,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 1007,
+    "departureDate": "2026-02-18",
+    "returnDate": null,
+    "package": "PREMIUM",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 4,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 18,
+      "B": 4,
+      "FIT": 0
+    },
+    "balance": 12,
+    "achievementPercent": 65
+  },
+  {
+    "id": 1008,
+    "departureDate": "2026-03-25",
+    "returnDate": null,
+    "package": "PREMIUM",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 3,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 24,
+      "B": 3,
+      "FIT": 0
+    },
+    "balance": 6,
+    "achievementPercent": 82
+  },
+  {
+    "id": 1009,
+    "departureDate": "2026-04-03",
+    "returnDate": null,
+    "package": "PREMIUM",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 15,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 15,
+    "achievementPercent": 50
+  },
+  {
+    "id": 1,
+    "departureDate": "2026-07-24",
+    "returnDate": "2026-08-04",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 21,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 9,
+    "achievementPercent": 70
+  },
+  {
+    "id": 2,
+    "departureDate": "2026-07-24",
+    "returnDate": "2026-07-31",
+    "package": "9D7N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 19,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 11,
+    "achievementPercent": 63
+  },
+  {
+    "id": 3,
+    "departureDate": "2026-08-15",
+    "returnDate": "2026-08-25",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 4,
+    "departureDate": "2026-08-27",
+    "returnDate": "2026-09-06",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 26,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 4,
+    "achievementPercent": 87
+  },
+  {
+    "id": 5,
+    "departureDate": "2026-09-04",
+    "returnDate": "2026-09-11",
+    "package": "9D7N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 6,
+    "departureDate": "2026-09-21",
+    "returnDate": "2026-10-01",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 16,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 14,
+    "achievementPercent": 53
+  },
+  {
+    "id": 7,
+    "departureDate": "2026-10-03",
+    "returnDate": "2026-10-13",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 25,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 5,
+    "achievementPercent": 83
+  },
+  {
+    "id": 8,
+    "departureDate": "2026-10-19",
+    "returnDate": "2026-10-29",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 25,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 5,
+    "achievementPercent": 83
+  },
+  {
+    "id": 9,
+    "departureDate": "2026-10-22",
+    "returnDate": "2026-10-30",
+    "package": "9D7N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 24,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 6,
+    "achievementPercent": 80
+  },
+  {
+    "id": 10,
+    "departureDate": "2026-10-31",
+    "returnDate": "2026-11-10",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 11,
+    "departureDate": "2026-11-03",
+    "returnDate": "2026-11-13",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 17,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 13,
+    "achievementPercent": 57
+  },
+  {
+    "id": 12,
+    "departureDate": "2026-11-12",
+    "returnDate": "2026-11-20",
+    "package": "9D7N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 16,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 14,
+    "achievementPercent": 53
+  },
+  {
+    "id": 13,
+    "departureDate": "2026-11-21",
+    "returnDate": "2026-12-01",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 19,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 11,
+    "achievementPercent": 63
+  },
+  {
+    "id": 14,
+    "departureDate": "2026-12-02",
+    "returnDate": "2026-12-12",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 23,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 7,
+    "achievementPercent": 77
+  },
+  {
+    "id": 15,
+    "departureDate": "2026-12-13",
+    "returnDate": "2026-12-23",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 20,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 10,
+    "achievementPercent": 67
+  },
+  {
+    "id": 16,
+    "departureDate": "2026-12-17",
+    "returnDate": "2026-12-27",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 21,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 9,
+    "achievementPercent": 70
+  },
+  {
+    "id": 17,
+    "departureDate": "2026-12-17",
+    "returnDate": "2026-12-27",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 19,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 11,
+    "achievementPercent": 63
+  },
+  {
+    "id": 18,
+    "departureDate": "2026-12-23",
+    "returnDate": "2027-01-02",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 0,
+    "achievementPercent": 100
+  },
+  {
+    "id": 19,
+    "departureDate": "2026-12-23",
+    "returnDate": "2027-01-02",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 25,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 5,
+    "achievementPercent": 83
+  },
+  {
+    "id": 20,
+    "departureDate": "2026-12-25",
+    "returnDate": "2027-01-03",
+    "package": "9D7N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 16,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 14,
+    "achievementPercent": 53
+  },
+  {
+    "id": 21,
+    "departureDate": "2027-01-06",
+    "returnDate": "2027-01-16",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "SV",
+    "status": "CONFIRM",
+    "target": {
+      "E": 25,
+      "B": 0,
+      "FIT": 3
+    },
+    "achieved": {
+      "E": 25,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 3,
+    "achievementPercent": 89
+  },
+  {
+    "id": 22,
+    "departureDate": "2027-01-08",
+    "returnDate": "2027-01-16",
+    "package": "9D7N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 21,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 18,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 3,
+    "achievementPercent": 86
+  },
+  {
+    "id": 23,
+    "departureDate": "2027-01-16",
+    "returnDate": "2027-01-26",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 29,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 1,
+    "achievementPercent": 97
+  },
+  {
+    "id": 24,
+    "departureDate": "2027-02-03",
+    "returnDate": "2027-02-13",
+    "package": "12D10N",
+    "sector": "MADINAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 21,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 31,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": -10,
+    "achievementPercent": 148
+  },
+  {
+    "id": 25,
+    "departureDate": "2027-02-08",
+    "returnDate": "2027-02-18",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 21,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 13,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 8,
+    "achievementPercent": 62
+  },
+  {
+    "id": 26,
+    "departureDate": "2027-02-18",
+    "returnDate": "2027-02-25",
+    "package": "9D7N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 5,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 25,
+    "achievementPercent": 17
+  },
+  {
+    "id": 27,
+    "departureDate": "2027-02-28",
+    "returnDate": "2027-03-10",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 10,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 20,
+    "achievementPercent": 33
+  },
+  {
+    "id": 28,
+    "departureDate": "2027-03-18",
+    "returnDate": "2027-03-28",
+    "package": "12D10N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 12,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 18,
+    "achievementPercent": 40
+  },
+  {
+    "id": 29,
+    "departureDate": "2027-03-19",
+    "returnDate": "2027-03-26",
+    "package": "9D7N",
+    "sector": "JEDDAH",
+    "flight": "MH",
+    "status": "CONFIRM",
+    "target": {
+      "E": 20,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 7,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 13,
+    "achievementPercent": 35
+  },
+  {
+    "id": 30,
+    "departureDate": "2027-03-26",
+    "returnDate": "2027-04-05",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 13,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 17,
+    "achievementPercent": 43
+  },
+  {
+    "id": 31,
+    "departureDate": "2027-08-10",
+    "returnDate": "2027-08-20",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 2,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 28,
+    "achievementPercent": 7
+  },
+  {
+    "id": 32,
+    "departureDate": "2027-10-21",
+    "returnDate": "2027-11-01",
+    "package": "9D7N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 3,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 27,
+    "achievementPercent": 10
+  },
+  {
+    "id": 33,
+    "departureDate": "2027-10-27",
+    "returnDate": "2027-11-06",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 9,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 21,
+    "achievementPercent": 30
+  },
+  {
+    "id": 34,
+    "departureDate": "2027-11-03",
+    "returnDate": "2027-11-13",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 2,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 28,
+    "achievementPercent": 7
+  },
+  {
+    "id": 35,
+    "departureDate": "2027-12-02",
+    "returnDate": "2027-12-12",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 3,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 27,
+    "achievementPercent": 10
+  },
+  {
+    "id": 36,
+    "departureDate": "2027-12-08",
+    "returnDate": "2027-12-15",
+    "package": "9D7N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 5,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 25,
+    "achievementPercent": 17
+  },
+  {
+    "id": 37,
+    "departureDate": "2027-12-31",
+    "returnDate": "2028-01-10",
+    "package": "12D10N",
+    "sector": "TBD",
+    "flight": "TBD",
+    "status": "DUMMY",
+    "target": {
+      "E": 30,
+      "B": 0,
+      "FIT": 0
+    },
+    "achieved": {
+      "E": 2,
+      "B": 0,
+      "FIT": 0
+    },
+    "balance": 28,
+    "achievementPercent": 7
+  }
+]

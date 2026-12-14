@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Departure {
+  id          Int       @id @default(autoincrement())
+  departureDate DateTime @db.Date
+  returnDate  DateTime? @db.Date
+  package     String
+  sector      String
+  flight      String    @default("")
+  status      String    @default("CONFIRM") // CONFIRM | DUMMY | DRAFT
+  targetE     Int       @default(0)
+  targetB     Int       @default(0)
+  targetFIT   Int       @default(0)
+  achievedE   Int       @default(0)
+  achievedB   Int       @default(0)
+  achievedFIT Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([departureDate])
+}
+
+model AuditLog {
+  id          Int      @id @default(autoincrement())
+  actorEmail  String
+  action      String   // CREATE | UPDATE | DELETE
+  departureId Int?
+  detail      Json?
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}

@@ -5,7 +5,7 @@ into a **shared** multi-user tracker: everyone edits one set of sales figures, b
 Designed to deploy on **Vercel** with a **Supabase Postgres** database and **Supabase Auth**.
 
 The dashboard UI, CSV export and PNG report generator are ported **verbatim** from the handoff;
-only the data layer changed (`localStorage` → shared API backed by Postgres).
+only the data layer changed (`localStorage` → shared API backed by Postgres). 
 
 ## Stack
 | Piece | What it does |

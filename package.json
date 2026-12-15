@@ -11,23 +11,27 @@
     "seed": "node --env-file=.env --import tsx scripts/seed.ts",
     "e2e": "node --env-file=.env --import tsx scripts/e2e.ts",
     "db:push": "prisma db push",
-    "migrate": "prisma migrate deploy"
+    "migrate": "prisma migrate deploy",
+    "db:push:staging": "node --env-file=.env.staging node_modules/prisma/build/index.js db push",
+    "seed:staging": "node --env-file=.env.staging --import tsx scripts/seed.ts",
+    "e2e:staging": "node --env-file=.env.staging --import tsx scripts/e2e.ts"
   },
   "dependencies": {
-    "next": "^15.5.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "@prisma/client": "^6.0.0",
+    "@supabase/ssr": "^0.5.0",
     "@supabase/supabase-js": "^2.45.0",
-    "@supabase/ssr": "^0.5.0"
+    "@vercel/speed-insights": "^2.1.1",
+    "next": "^16.5.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "prisma": "^6.0.0",
-    "typescript": "^5.6.0",
-    "tsx": "^4.19.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0"
+    "@types/react-dom": "^19.0.0",
+    "prisma": "^6.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
   },
   "allowScripts": {
     "prisma@6.19.3": true,

@@ -32,11 +32,14 @@ export async function updateSession(request: NextRequest) {
 
   const path = request.nextUrl.pathname;
   const isAuthRoute = path.startsWith("/login") || path.startsWith("/auth");
+  const isApi = path.startsWith("/api");
   const isPublicAsset =
     path.startsWith("/_next") || path === "/favicon.ico" || path.startsWith("/dashboard.js");
 
-  // Not signed in and trying to reach the app -> send to login.
-  if (!user && !isAuthRoute && !isPublicAsset) {
+  // Not signed in and trying to reach a page -> send to login.
+  // API routes are left to enforce their own auth (they return 401 JSON), so the
+  // client's "session expired" handling works instead of following a redirect to HTML.
+  if (!user && !isAuthRoute && !isPublicAsset && !isApi) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     return NextResponse.redirect(url);

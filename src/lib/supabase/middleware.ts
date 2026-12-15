@@ -37,6 +37,8 @@ export async function updateSession(request: NextRequest) {
     path.startsWith("/_next") ||
     path === "/favicon.ico" ||
     path.startsWith("/dashboard.js") ||
+    path === "/manifest.webmanifest" ||
+    path === "/sw.js" ||
     /\.(?:svg|png|jpg|jpeg|gif|webp|ico)$/.test(path);
 
   // Not signed in and trying to reach a page -> send to login.

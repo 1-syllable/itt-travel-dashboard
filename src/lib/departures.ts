@@ -13,6 +13,15 @@ export type ClientRow = {
   ae: number; ab: number; af: number;
 };
 
+export type DeletedRow = ClientRow & {
+  deletedAt: string;
+  purgeAt: string;
+  deletedBy: string;
+};
+
+const RECOVERY_MS = 72 * 60 * 60 * 1000; // 72 hours
+export const RECOVERY_WINDOW_MS = RECOVERY_MS;
+
 const iso = (d: Date) => new Date(d).toISOString().slice(0, 10);
 
 export function toClient(r: Departure): ClientRow {
@@ -26,6 +35,16 @@ export function toClient(r: Departure): ClientRow {
     status: r.status,
     te: r.targetE, tb: r.targetB, tf: r.targetFIT,
     ae: r.achievedE, ab: r.achievedB, af: r.achievedFIT,
+  };
+}
+
+export function toDeletedClient(r: Departure): DeletedRow {
+  const deletedAt = r.deletedAt ? new Date(r.deletedAt) : new Date();
+  return {
+    ...toClient(r),
+    deletedAt: deletedAt.toISOString(),
+    purgeAt: new Date(deletedAt.getTime() + RECOVERY_MS).toISOString(),
+    deletedBy: r.deletedBy || "",
   };
 }
 
@@ -55,4 +74,33 @@ export function parseBody(b: Record<string, unknown>) {
     targetE: n(b.te), targetB: n(b.tb), targetFIT: n(b.tf),
     achievedE: n(b.ae), achievedB: n(b.ab), achievedFIT: n(b.af),
   };
+}
+
+// Human-readable list of changed fields between two departure rows (for audit detail).
+const FIELD_LABELS: Record<string, string> = {
+  departureDate: "Departure", returnDate: "Return", package: "Package",
+  sector: "Sector", flight: "Flight", status: "Status",
+  targetE: "Target E", targetB: "Target B", targetFIT: "Target FIT",
+  achievedE: "Achieved E", achievedB: "Achieved B", achievedFIT: "Achieved FIT",
+};
+
+function fieldStr(k: string, v: unknown): string {
+  if (v === null || v === undefined) return "\u2014";
+  if (v instanceof Date) return iso(v);
+  return String(v);
+}
+
+export function describeChanges(
+  prev: Record<string, unknown>,
+  next: Record<string, unknown>
+): string {
+  const parts: string[] = [];
+  for (const k of Object.keys(FIELD_LABELS)) {
+    const a = prev[k] instanceof Date ? iso(prev[k] as Date) : prev[k];
+    const b = next[k] instanceof Date ? iso(next[k] as Date) : next[k];
+    if (String(a) !== String(b)) {
+      parts.push(`${FIELD_LABELS[k]}: ${fieldStr(k, prev[k])} \u2192 ${fieldStr(k, next[k])}`);
+    }
+  }
+  return parts.length ? parts.join("; ") : "Saved without field changes";
 }

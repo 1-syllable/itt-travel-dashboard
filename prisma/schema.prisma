@@ -22,18 +22,21 @@ model Departure {
   achievedE   Int       @default(0)
   achievedB   Int       @default(0)
   achievedFIT Int       @default(0)
+  deletedAt   DateTime?            // soft-delete timestamp; null = active
+  deletedBy   String?              // email of staff who removed it
   createdAt   DateTime  @default(now())
   updatedAt   DateTime  @updatedAt
 
   @@index([departureDate])
+  @@index([deletedAt])
 }
 
 model AuditLog {
   id          Int      @id @default(autoincrement())
   actorEmail  String
-  action      String   // CREATE | UPDATE | DELETE
+  action      String   // ADDED | UPDATED | REMOVED | RESTORED | PURGED
   departureId Int?
-  detail      Json?
+  detail      Json?    // { departure, pkg, sector, message }
   createdAt   DateTime @default(now())
 
   @@index([createdAt])

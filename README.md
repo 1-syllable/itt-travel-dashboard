@@ -4,9 +4,8 @@ A shared, multi-user Umrah sales tracker: every staff member edits **one** datas
 login, with a **72-hour Deleted-Trips recovery bin** and a full **audit trail**.
 Built on **Next.js 15 + Prisma 6 + Supabase**, deployed on **Vercel**.
 
-Ported from the vendor's single-file `localStorage` prototype — the dashboard UI, CSV export
-and PNG report generator are kept **verbatim**; only the data layer was rewired to a shared
-Postgres API, and staff identity comes from **real authentication** (not a typed-in name).
+The dashboard UI, CSV export and PNG report generator are ported **verbatim** from the handoff;
+only the data layer changed (`localStorage` → shared API backed by Postgres). 
 
 ## Stack
 | Piece | What it does |

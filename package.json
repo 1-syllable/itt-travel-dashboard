@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "postinstall": "prisma generate",
-    "seed": "tsx scripts/seed.ts",
-    "e2e": "tsx scripts/e2e.ts",
+    "seed": "node --env-file=.env --import tsx scripts/seed.ts",
+    "e2e": "node --env-file=.env --import tsx scripts/e2e.ts",
     "db:push": "prisma db push",
     "migrate": "prisma migrate deploy"
   },

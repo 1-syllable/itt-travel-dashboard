@@ -34,7 +34,10 @@ export async function updateSession(request: NextRequest) {
   const isAuthRoute = path.startsWith("/login") || path.startsWith("/auth");
   const isApi = path.startsWith("/api");
   const isPublicAsset =
-    path.startsWith("/_next") || path === "/favicon.ico" || path.startsWith("/dashboard.js");
+    path.startsWith("/_next") ||
+    path === "/favicon.ico" ||
+    path.startsWith("/dashboard.js") ||
+    /\.(?:svg|png|jpg|jpeg|gif|webp|ico)$/.test(path);
 
   // Not signed in and trying to reach a page -> send to login.
   // API routes are left to enforce their own auth (they return 401 JSON), so the

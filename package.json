@@ -11,10 +11,7 @@
     "seed": "node --env-file=.env --import tsx scripts/seed.ts",
     "e2e": "node --env-file=.env --import tsx scripts/e2e.ts",
     "db:push": "prisma db push",
-    "migrate": "prisma migrate deploy",
-    "db:push:staging": "node --env-file=.env.staging node_modules/prisma/build/index.js db push",
-    "seed:staging": "node --env-file=.env.staging --import tsx scripts/seed.ts",
-    "e2e:staging": "node --env-file=.env.staging --import tsx scripts/e2e.ts"
+    "migrate": "prisma migrate deploy"
   },
   "dependencies": {
     "@prisma/client": "^6.0.0",

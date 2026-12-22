@@ -9,7 +9,7 @@ const prisma = new PrismaClient();
 let pass = 0, fail = 0;
 function check(name: string, cond: boolean) {
   console.log((cond ? "PASS" : "FAIL") + "  " + name);
-  cond ? pass++ : fail++;
+  if (cond) pass++; else fail++;
 }
 
 async function main() {

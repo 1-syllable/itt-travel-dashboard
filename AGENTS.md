@@ -2,7 +2,7 @@
 
 Operational guide for AI coding agents (and humans) working on this repo, centered on the
 **deployment process**. Pair with: `README.md` (setup/run), `SPECIFICATIONS.md` (design decisions),
-`STAGING.md` (staging), `docs/keepalive-workflow.md` (keepalive).
+`docs/keepalive-workflow.md` (keepalive).
 
 ## What this is
 Shared, multi-user Umrah sales dashboard. **Next.js (App Router) + Prisma + Supabase (Postgres +
@@ -28,8 +28,6 @@ npm run build          # prisma generate && next build  (on Windows use `npx nex
 npm run e2e            # data-layer verification against the DB in .env
 npm run seed           # load prisma/seed-data.json (idempotent)
 npx prisma db push     # apply schema to the DB in .env
-# staging equivalents read .env.staging:
-npm run db:push:staging && npm run seed:staging && npm run e2e:staging
 ```
 
 ## Deployment process (the main workflow)
@@ -89,4 +87,23 @@ scripts/                     seed.ts, e2e.ts
 
 ## Testing new versions safely
 Use a **separate Supabase project** as staging and point Vercel **Preview** at it so production data
-is never touched. Run the `*:staging` scripts, then the UAT checklist, then promote + tag.
+is never touched (staging provisioning is managed outside this repo). Then run the UAT checklist,
+promote + tag.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

@@ -9,7 +9,7 @@ prototype; only the data layer changed (`localStorage` -> shared API backed by P
 
 > This README is intentionally free of secrets and account-specific values (URLs, project refs,
 > emails, keys). Fill those in from your own `.env` / provider dashboards. Design rationale lives in
-> [`SPECIFICATIONS.md`](./SPECIFICATIONS.md); the staging flow in [`STAGING.md`](./STAGING.md).
+> [`SPECIFICATIONS.md`](./SPECIFICATIONS.md); agent/ops notes in [`AGENTS.md`](./AGENTS.md).
 
 ## Stack
 | Piece | What it does |
@@ -143,9 +143,8 @@ figures). Needs HTTPS — Vercel provides it.
   serverless.
 
 ## Staging (test versions off production data)
-Use a **separate Supabase project** for a staging environment and point Vercel **Preview** at it, so
-new versions never touch production data. Full runbook + `npm run *:staging` scripts in
-[`STAGING.md`](./STAGING.md).
+Test new versions against a **separate Supabase project** (point Vercel **Preview** at it) so
+production data is never touched. Staging provisioning and credentials are managed outside this repo.
 
 ## Go-live checklist
 - [ ] `DATABASE_URL` = pooled 6543 (`?pgbouncer=true`); `DIRECT_URL` = 5432; password `%`-encoded.
@@ -182,5 +181,5 @@ public/dashboard.js               UI logic, rewired localStorage -> shared API
 public/sw.js, public/icon-*.png   PWA service worker + generated icons
 scripts/seed.ts | scripts/e2e.ts  loader | data-layer verification (14 checks)
 docs/keepalive-workflow.md        how to enable the scheduled warm-up
-SPECIFICATIONS.md | STAGING.md    design decisions | staging runbook
+SPECIFICATIONS.md | AGENTS.md     design decisions | agent & deployment guide
 ```

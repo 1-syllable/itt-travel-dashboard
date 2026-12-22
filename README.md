@@ -146,6 +146,26 @@ figures). Needs HTTPS — Vercel provides it.
 Test new versions against a **separate Supabase project** (point Vercel **Preview** at it) so
 production data is never touched. Staging provisioning and credentials are managed outside this repo.
 
+## Development
+```bash
+npm install            # required after pulling — ESLint/Prisma devDeps
+npm run dev            # dev server at http://localhost:3000
+npm run lint           # ESLint (flat config)
+npx tsc --noEmit       # type check
+npm run e2e            # 14 data-layer checks against the DB in .env
+npm run build          # production build (prisma generate && next build)
+```
+- **Linting:** config in `eslint.config.mjs` using Next 16's native flat config
+  (`next/core-web-vitals` + `next/typescript`). `next lint` was **removed in Next 16** — use `npm run lint`.
+- **Request middleware** uses the Next 16 **`proxy`** convention: the entry file is **`src/proxy.ts`**
+  (exports `proxy` + `config.matcher`), *not* `middleware.ts`. It refreshes the Supabase session and
+  gates routes; `/api/*` returns 401 JSON while public assets, the manifest, `/sw.js` and `/api/health`
+  are excluded.
+- **Auth pages are dynamic:** `src/app/login` and `src/app/reset-password` each carry a tiny
+  `layout.tsx` with `export const dynamic = "force-dynamic"` so they are not statically prerendered.
+- **Prisma:** keep the `prisma` CLI and `@prisma/client` on the **same version**; run
+  `npx prisma generate` after editing `schema.prisma`.
+
 ## Go-live checklist
 - [ ] `DATABASE_URL` = pooled 6543 (`?pgbouncer=true`); `DIRECT_URL` = 5432; password `%`-encoded.
 - [ ] `NEXT_PUBLIC_SUPABASE_URL` ends at `.co` (no `/rest/v1/`).
@@ -161,6 +181,7 @@ production data is never touched. Staging provisioning and credentials are manag
 ## Project layout
 ```
 vercel.json                       pins serverless functions to the DB region
+eslint.config.mjs                 ESLint flat config (Next 16)
 prisma/schema.prisma              Departure (soft-delete fields) + AuditLog
 prisma/seed-data.json             departures seed data
 src/app/page.tsx                  protected dashboard (injects markup + /dashboard.js)
@@ -177,6 +198,7 @@ src/lib/departures.ts             Prisma<->client mapping, validation, change-di
 src/lib/audit.ts                  write + map audit entries
 src/lib/prisma.ts                 Prisma global singleton
 src/lib/supabase/*                SSR auth clients + session middleware
+src/proxy.ts                      Next 16 proxy (request middleware): session refresh + route gate
 public/dashboard.js               UI logic, rewired localStorage -> shared API
 public/sw.js, public/icon-*.png   PWA service worker + generated icons
 scripts/seed.ts | scripts/e2e.ts  loader | data-layer verification (14 checks)
